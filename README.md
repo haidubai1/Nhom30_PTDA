@@ -189,7 +189,7 @@ npm test
 - Dependency có thể phát sinh cảnh báo bảo mật theo thời gian; cần kiểm tra và cập nhật có kiểm soát trước khi triển khai production.
 
 
-## 6. Chế độ giao diện theo Sprint
+## 9. Chế độ giao diện theo Sprint
 
 Dự án có 3 mức giao diện/chức năng, đổi bằng `APP_VERSION` trong file `.env`:
 
